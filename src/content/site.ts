@@ -632,7 +632,10 @@ export const videoSection = {
  * Approved Lusean Child's Trust Foundation videos.
  * Add a future approved video by appending its YouTube id and a title.
  */
-export const videos: FoundationVideo[] = [
+export const videos: FoundationVideo[] = [  {
+    id: "-qicR4qxWS8",
+    title: "Lusean Child's Trust Foundation – Lusean in Action",
+  },
   { id: "3XefBT_OFlM", title: "Lusean Child's Trust Foundation — Lusean in Action (1)" },
   { id: "aUi6CQXsmL0", title: "Lusean Child's Trust Foundation — Lusean in Action (2)" },
   { id: "0TYMClfHn7o", title: "Lusean Child's Trust Foundation — Lusean in Action (3)" },
