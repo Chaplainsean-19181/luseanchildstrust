@@ -633,6 +633,11 @@ export const videoSection = {
  * Add a future approved video by appending its YouTube id and a title.
  */
 export const videos: FoundationVideo[] = [  {
+    id: "t7z3SGKwkPs",
+    title: "Borehole Installation – Bringing Clean Water and Hope",
+    description:
+      "Witness Lusean Child's Trust Foundation's commitment to improving access to clean water, promoting better sanitation and bringing lasting hope to vulnerable children and communities.",
+  },  {
     id: "-qicR4qxWS8",
     title: "Lusean Child's Trust Foundation – Lusean in Action",
   },
